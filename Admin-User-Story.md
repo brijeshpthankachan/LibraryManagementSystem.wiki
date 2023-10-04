@@ -1,4 +1,4 @@
-## Story:
+## Story
 As an admin of the Library Management System, I want to efficiently manage and maintain the library's resources, user accounts, and transactions to ensure a smooth and organized library operation.
 
 ## Acceptance Criteria:
