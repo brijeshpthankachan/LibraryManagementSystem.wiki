@@ -5,6 +5,7 @@ I just wanted to start a simple project, and what could be more amusingly ordina
 It's like deciding to bake cookies on a rainy day—just a fun little project to keep me busy!" 😄📚
 
 Ideally it should offer the following features.
+
 **For Administrators:**
 - Simplify resource management: Add, categorize, and track books and other materials efficiently.
 - Secure user management: Administer librarian accounts, assign permissions, and monitor user activity.
